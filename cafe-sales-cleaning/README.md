@@ -51,4 +51,4 @@ Microsoft Excel Power Query (M).
 
 ## What I would do next
 
-Turn the query into a reusable function so it can clean any file in this format, then build a small dashboard on the cleaned table.
+Turn the query into a reusable function so it can clean any file in this format.

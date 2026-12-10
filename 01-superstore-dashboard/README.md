@@ -2,7 +2,7 @@
 
 Interactive Excel dashboard analysing Superstore sales, profit and discounting. Built with PivotTables, PivotCharts, the Data Model and Slicers (Category, Ship Date year, Segment, Discount).
 
-![Dashboard](dashboard.jpg)
+![Dashboard](dashboard.jpg.png)
 
 ## What I did
 - Checked and cleaned the data in Power Query, including removing a duplicated row

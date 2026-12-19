@@ -2,6 +2,8 @@
 
 An interactive Excel dashboard built on Microsoft's AdventureWorks sample database, with a star-schema data model in Power Pivot, DAX measures, and a one-screen sales overview.
 
+![Dashboard](dashboard.jpg)
+
 ## The question
 
 Which product category and which country drive sales and profit, how have sales moved month by month, and where does the margin actually come from?
@@ -15,7 +17,7 @@ Microsoft AdventureWorks 2019 sample database, internet (web) sales channel only
 - Loaded five tables into the Excel Data Model: FactInternetSales plus DimProduct, DimCustomer, DimDate and DimSalesTerritory.
 - Built a star schema with four many-to-one relationships from the fact table to the dimensions, and marked DimDate as the date table.
 - Wrote six DAX measures: Total Sales, Total Cost, Gross Profit, Gross Margin %, Orders and Customers. Orders uses DISTINCTCOUNT of SalesOrderNumber because one order can have several lines, and Customers uses DISTINCTCOUNT of CustomerKey because customer names repeat.
-- Built the dashboard: four KPI cards, sales by category, sales by country, and a monthly trend by year, with slicers for year, category and country.
+- Built the dashboard: six KPI cards (Total Sales, Gross Profit, Total Cost, Orders, Customers and Gross Margin %), sales by category, sales by country, and a monthly trend by year, with slicers for year, category and country.
 
 ## Key numbers
 
